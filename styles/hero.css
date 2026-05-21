@@ -92,3 +92,24 @@
     display: flex;
     gap: 20px;
 }
+
+@media (max-width: 1200px) {
+    #hero .hero-text{
+
+        & h1{
+            font-size: 9em;
+        }
+
+        & h2{
+            font-size: 4em;
+        }
+
+        & h3{
+            font-size: 1.8em;
+        }
+    }
+
+    #hero{
+        
+    }
+}
